@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sambhalo POS: orders, stock and money for small businesses</title>
+<meta name="description" content="Sambhalo POS is an Android app that keeps a small business’s orders, stock, payments and reminders together, on its own phone.">
+<meta name="theme-color" content="#59011b">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<style>
+.hero{background:var(--wine);color:#fff;padding:34px var(--side) 0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0 64px;overflow:hidden}
+.hero h1{font-size:clamp(42px,6.4vw,74px);padding-top:clamp(12px,5vw,64px)}
+.hero p{font-size:clamp(18px,1.9vw,21px);line-height:1.55;color:#f3e4e6;max-width:33em;margin-top:22px}
+.hero p.soon{color:var(--gold);font-weight:600;margin:22px 0 70px}
+.hero img{width:100%;max-width:340px;justify-self:end;align-self:end;border:8px solid var(--deep);border-bottom:0;border-radius:34px 34px 0 0;height:520px;object-fit:cover;object-position:top}
+.torn{display:block;width:100%;height:18px;background:var(--wine);-webkit-mask:radial-gradient(circle 15px at 15px -3px,#000 98%,#0000) 0 0/30px 18px repeat-x;mask:radial-gradient(circle 15px at 15px -3px,#000 98%,#0000) 0 0/30px 18px repeat-x}
+section{padding:clamp(56px,8vw,96px) var(--side) 0}
+section>p{max-width:40em;margin-top:16px;color:var(--mut)}
+dl{margin-top:30px;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 40px;padding:18px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:700;font-size:19px}
+dd{color:var(--mut);max-width:40em}
+figure{margin-top:34px}
+figure img{width:100%;border:1px solid var(--line);border-radius:14px}
+figcaption{font-size:15px;color:var(--mut);margin-top:10px}
+.data{margin-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px);background:#f5f4f3}
+.data ul{margin-top:26px;padding-left:1.1em;max-width:42em}
+.data li{margin-top:12px;padding-left:4px}
+.data li::marker{color:#a57a2c}
+.data .go{margin-top:28px}
+.data .go a{display:inline-block;background:var(--wine);color:#fff;font-weight:600;text-decoration:none;padding:14px 22px;border-radius:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero img{justify-self:center;height:430px;max-width:300px}.hero p.soon{margin-bottom:44px}dl div{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="name" href="./"><img src="icon.png" alt="" width="40" height="40">Sambhalo POS</a>
+  <a href="privacy-policy.html">Privacy policy</a>
+</header>
+<main>
+<div class="hero">
+  <div>
+    <h1>Every order and every rupee, looked after</h1>
+    <p>Sambhalo POS is an Android app for people who take orders: home bakers, tiffin kitchens, gift makers, tailors and small shops. It keeps orders, stock, payments and reminders together, on your own phone.</p>
+    <p class="soon">Free, with no ads. Coming soon to Google Play.</p>
+  </div>
+  <img src="phone-orders.webp" width="720" height="1280" alt="The orders page on a phone, with orders grouped into new, paid and preparing">
+</div>
+<i class="torn" aria-hidden="true"></i>
+
+<section>
+  <h2>What it keeps track of</h2>
+  <dl>
+    <div><dt>Orders</dt><dd>Who ordered what, for when, and where it goes. Move each order through your own steps, from new to delivered. Paste a WhatsApp message and the app fills in what it finds.</dd></div>
+    <div><dt>Payments</dt><dd>What’s paid and what’s still due. Send a bill, a payment request or your UPI QR code by WhatsApp.</dd></div>
+    <div><dt>Stock</dt><dd>What you have left, taken down as you make each order, with a warning when something runs low. Take a photo of a printed bill and it lists what you bought.</dd></div>
+    <div><dt>Money</dt><dd>What you spent, what you earned, and the profit on every order and item. Reports for any dates you choose.</dd></div>
+    <div><dt>Reminders</dt><dd>Before each delivery, when one is late, and for anything else you need to do. They can ring until you answer.</dd></div>
+    <div><dt>Customers</dt><dd>Everything someone ordered before, so making the same order again is quick.</dd></div>
+    <div><dt>Your own look</dt><dd>Your name, logo, colours and words, on the app and on your bills.</dd></div>
+  </dl>
+</section>
+
+<section>
+  <h2>Also in your laptop’s browser</h2>
+  <p>Turn on the web view and the phone shares the whole app over your own Wi-Fi, protected by a PIN. What you change on the laptop or iPad changes on the phone too. Nothing goes through a server of ours.</p>
+  <figure><img src="laptop.webp" width="1600" height="1000" loading="lazy" alt="The same orders page in a laptop’s browser, with a menu on the left"><figcaption>The shop and the customers in these pictures are made up.</figcaption></figure>
+</section>
+
+<section class="data" id="your-data">
+  <h2>Your data stays yours</h2>
+  <ul>
+    <li><b>It’s kept on your phone.</b> There’s no account to make with us, and we can’t see your orders, customers or money.</li>
+    <li><b>Google Drive is your choice.</b> If you link your Google account, the app saves backup copies to your own Google Drive every hour or two, and can bring them back on a new phone. That is the only thing it uses your Google account for.</li>
+    <li><b>It sees only its own files.</b> The app can open the backup files it made in your Drive, and nothing else there.</li>
+    <li><b>You can stop at any time.</b> Turn the backup off in the app, or remove its access in your Google account.</li>
+  </ul>
+  <p class="go"><a href="privacy-policy.html">Read the privacy policy</a></p>
+</section>
+</main>
+<footer><span>Sambhalo POS is made by DM Arts (Daljit Singh)</span><a href="privacy-policy.html">Privacy policy</a><a href="mailto:daljitsingh1101@gmail.com">daljitsingh1101@gmail.com</a></footer>
+</body>
+</html>
